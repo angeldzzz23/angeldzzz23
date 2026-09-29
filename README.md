@@ -1,36 +1,34 @@
 ## Hey there, world! 🌍👋
 
-iOS + backend engineer. Obsessed with the intersection of art, code, and scrappy products. I ship fast, debug hard, and know how to move very fast without breaking everything. Passionate about backend infra, distributed systems, and turning chaotic ideas into real features overnight. Also into marathons, Ironman training, and crafting perfect playlists.
+iOS + backend engineer. Obsessed with the intersection of art, code, and scrappy products. I ship fast, debug hard, and know how to move very fast without breaking everything. Passionate about backend infra, distributed systems, and turning chaotic ideas into real features overnight.
 
 ### About Me 
-- Software Engineer who loves building things that scale.
-- Not an endurance athlete (officially) - but have completed three marathon and  now training for an Ironman 
+ Outside of code, I'm usually running, training for something unnecessarily difficult, or trying to find the perfect playlist. 
 
 ### What Im into 
-- Backend: Spring boot, Nest, Node.js and FastAPi
+- backend: Spring boot, Nest/Node.js. 
 - iOS: SwiftUI + UIkit
 - Infra & DevOp: Terraform and Jenkins, Prometheus and Aws
-- ML: Tensorflow + reading papers
-- Cybersecurity/Networking (Still learning, but actively exploring )
+- Cybersecurity/Networking/Databases.  
 
 ### 🛠 Tech I’ve Worked With
 
- - Typescript/react
+ - Typescript
  - Python
  - Kotlin (Jetpack Compose + XML).
  - C, C++
  - Rust
- - Go
 
 ### Projects i've built
 
 Most of these are a mix of interesting side projects, companies I’ve built, client work I’ve done or companies i've worked for. For almost every project, I’ve been involved in every step of the process, ranging from the ideation (development of SRS/PRD) through design and actual development.
 
-### Tunesplit V2 - March 2026-current 
+### Tunesplit - June 2026-current 
 
-- Building an agentic royalty accounting platform for music publishers, distributors and labels, using React, TypeScript, Convex, springboot and AWS. The platform supports multi-currency royalty accounting, client/payee onboarding, catalog reconciliation, tax form management for both US and non US countries, statement generation, and payout workflows. Agentic operations assist with royalty file parsing, data validation, anomaly detection, catalog matching, discrepancy resolution, statement preparation, and accounting workflow automation. Onboarded around 144 clients and processing 1M+ dollars across catalog, royalty, payee, and statement data
-- url: https://tunesplit.com
-
+- Building an agentic royalty accounting platform for music labels.
+- The platform supports multi-currency royalty accounting, client/payee onboarding, catalog reconciliation, tax form management for both US and non US countries, statement generation, and payout workflows. Agentic operations assist with royalty file parsing, data validation, anomaly detection, catalog matching, discrepancy resolution, statement preparation, and accounting workflow automation.
+- Onboarded around 144 clients and processing 1M+ dollars across catalog, royalty, payee, and statement data.
+- Learn more: https://tunesplit.com
 
 #### AnswersAI 
 
