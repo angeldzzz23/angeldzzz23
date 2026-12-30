@@ -9,7 +9,8 @@ iOS + backend engineer. Obsessed with the intersection of art, code, and scrappy
 - backend: Spring boot, Nest/Node.js. 
 - iOS: SwiftUI + UIkit
 - Infra & DevOp: Terraform and Jenkins, Prometheus and Aws
-- Cybersecurity/Networking/Databases.  
+- Networking/Databases.
+- Writing: https://medium.com/@angeldzambrano99
 
 ### 🛠 Tech I’ve Worked With
 
@@ -87,6 +88,5 @@ The project creates a fun, Duolingo-style mobile app for Android and iOS that he
 
 # 🎧 More About Me 
 - 📫 How to reach me again: angeldzambrano99@gmail.com
-- https://medium.com/@angeldzambrano99
 - Listen to my Latin R&B playlist: <a href="https://open.spotify.com/playlist/1uXII1uCQ1dW0Zo6lupxmh?si=708ae888e9fd4639">link</a>
 - Not a fan of my Latin R&B playlist? Listen to my modern bolero playlist: <a href="https://open.spotify.com/playlist/4Wj0LgnWk1lsSAjA5agFPg?si=39c9abfa1a304d2e">link</a>
